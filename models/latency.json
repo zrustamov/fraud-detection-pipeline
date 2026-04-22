@@ -1,0 +1,15 @@
+{
+  "requests_sent": 2000,
+  "successful": 2000,
+  "errors": 0,
+  "wall_seconds": 5.63,
+  "throughput_rps": 355.1,
+  "latency_ms": {
+    "min": 8.43,
+    "p50": 21.35,
+    "p95": 26.95,
+    "p99": 30.79,
+    "max": 171.03,
+    "mean": 21.4
+  }
+}

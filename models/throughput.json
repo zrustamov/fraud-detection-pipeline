@@ -1,0 +1,10 @@
+{
+  "total_events": 285307,
+  "first_event": "2026-04-22T08:05:33.142284+00:00",
+  "last_event": "2026-04-22T08:18:08.912859+00:00",
+  "wall_seconds_raw": 755.77,
+  "wall_seconds_active": 99.05,
+  "throughput_events_per_sec_active": 2880.3,
+  "unique_cards": 5000,
+  "fraud_rate": 0.00172
+}

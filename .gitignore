@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data + models (keep git repo small; recoverable from sources)
+data/raw/*.csv
+data/features/
+models/*.pkl
+models/*.joblib
+
+# Spark
+spark-warehouse/
+checkpoint/
+*.crc
+_SUCCESS
+
+# Local runtime logs
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
